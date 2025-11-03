@@ -21,3 +21,30 @@
          url("/static/fonts/Inter-Regular.woff2") format("woff");
     font-weight: 400;
 }
+
+@font-face {
+    font-family: "Inter";
+    src: local('Inter'), local('Inter-Italic'), local('Inter Italic'),
+         url("/static/fonts/Inter_18pt-Italic.ttf") format("truetype"),
+         url("/static/fonts/Inter_18pt-Italic.woff2") format("woff");
+    font-style: italic;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: local('Inter'), local('Inter-MediumItalic'), local('Inter Medium Italic'),
+         url("/static/fonts/Inter_18pt-MediumItalic.ttf") format("truetype"),
+         url("/static/fonts/Inter_18pt-MediumItalic.woff2") format("woff");
+    font-style: italic;
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: local('Inter'), local('Inter-BoldItalic'), local('Inter Bold Italic'),
+         url("/static/fonts/Inter_18pt-BoldItalic.ttf") format("truetype"),
+         url("/static/fonts/Inter_18pt-BoldItalic.woff2") format("woff");
+    font-style: italic;
+    font-weight: 700;
+}
