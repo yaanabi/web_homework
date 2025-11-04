@@ -59,4 +59,11 @@
     border: none;
     padding: 10px 16px;
     cursor: pointer;
+    
 }
+
+.contact-form {
+    background: url('/static/images/ta.jpg') no-repeat;
+    background-size: 25%;
+}
+
