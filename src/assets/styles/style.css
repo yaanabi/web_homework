@@ -62,7 +62,33 @@
 }
 
 .contact-form {
-    background: url('/static/images/ta.jpg') no-repeat;
+    background: url('/src/assets/img/ta.jpg') no-repeat;
     background-size: 25%;
 }
 
+
+header {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(#f7f9f9 0%, #e6efef 20%, #2e7776 100%);
+}
+
+header nav ul {
+    display: inline-flex;
+}
+
+header nav li {
+    list-style-type: none;
+    position: relative;
+    border-right: 3px solid white;
+    border-radius: 0 25px 25px 0;
+    box-shadow: 3px 0 0 0 rgba(0, 0, 0);
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+}
