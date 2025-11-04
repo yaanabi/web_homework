@@ -5,6 +5,7 @@
     <title>Contacts</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/assets/styles/style.css">
 </head>
 
 <body>
@@ -18,41 +19,41 @@
         </nav>
     </header>
     <main>
-        <h2>Contact us</h2>
-        <p>свяжитесь со мной кто то</p>
+        <h2 class="heading-h2">Contact us</h2>
+        <p class="text-paragraph">свяжитесь со мной кто то</p>
         <img src="static/images/contact.jpg" alt="thinking baby" width="250">
 
-        <h4>Address</h4>
-        <p>улица 1</p>
+        <h4 class="heading-h4">Address</h4>
+        <p class="text-paragraph">улица 1</p>
 
-        <h4>Phone</h4>
-        <p>
+        <h4 class="heading-h4">Phone</h4>
+        <p class="text-paragraph">
         <ul>
             <li>телефон мой: +7 (777) 123-45-67</li>
             <li>телефон другой: +7 (133) 723-45-67</li>
         </ul>
         </p>
 
-        <h4>Online service</h4>
-        <p>
+        <h4 class="heading-h4">Online service</h4>
+        <p class="text-paragraph">
         <ul>
             <li><a href="index.html">сайт</a></li>
             <li><a href="mailto:web@gmail.com">Почта</a></li>
         </ul>
         </p>
 
-        <h4>Send us message</h4>
+        <h4 class="heading-h4">Send us message</h4>
         <form>
             <label for="fullname">ФИО:</label><br>
-            <input type="text" id="fullname" required><br>
+            <input class="form-field" type="text" id="fullname" required><br>
 
             <label for="email">Почта:</label><br>
-            <input type="email" id="email" required><br>
+            <input class="form-field" type="email" id="email" required><br>
 
             <label for="message">Ваши пожелания:</label><br>
-            <textarea id="message" required></textarea><br>
+            <textarea class="form-field" id="message" required></textarea><br>
 
-            <button type="submit">Отправть</button>
+            <button class="btn-submit" type="submit">Отправть</button>
         </form>
     </main>
     <hr>
