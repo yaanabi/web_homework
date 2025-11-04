@@ -47,18 +47,17 @@
 }
 
 .btn-submit {
-    background: #5A98D0;
-    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
-    border-radius: 10px;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 26px;
-    text-align: center;
-    color: #FFFFFF;
-    text-transform: uppercase;
+    background: linear-gradient(90deg, #3b7dff 0%, #a042ff 100%);
     border: none;
-    padding: 10px 16px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 14px 46px;
+    border-radius: 15px;
     cursor: pointer;
+    letter-spacing: 0.05em;
+    transition: transform .1s ease-out, box-shadow .1s ease-out;
+    display: inline-block;
     
 }
 
