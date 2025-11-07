@@ -2,45 +2,339 @@
 <html>
 
 <head>
-    <title>Test page</title>
+    <title>IT WEBSTIE</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/src/assets/styles/style.css">
 </head>
 
 <body>
-    <header>
-        <img src="src/assets/img/ta.jpg" alt="Site logo" width="100">
-        <nav aria-label="Хлебные крошки">
+    <header class="header-section">
+        <h1 class="logo">IT WEBSTIE</h1>
+        <nav class="nav-list">
             <ul>
-                <li><a href="/">Главная</a></li>
-                <li><a href="/contacts.html">Контакты</a></li>
-                <li><a href="#">Три</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Media</a></li>
+                <li><a href="#">Cases</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contacts</a></li>
             </ul>
         </nav>
+        <div class="contacts">
+            <p> +7 (111) 111-11-11 +7 (111) 111-11-11</p>
+            <p>itcompany@mail.com</p>
+        </div>
     </header>
-    <main>
-        <h1 class="heading-h1">Главная страница</h1>
-        <p class="text-paragraph">главная страница моего сайта</p>
 
-        <h3 class="heading-h3">Добро пожаловать</h3>
-        <h4 class="heading-h4">сайт для практики веба</h4>
-        <p class="text-paragraph">еще немного текста, не знаю что писать</p>
-
-        <h3 class="heading-h3">Еще заголовок</h3>
-        <p class="text-paragraph">еще один параграф</p>
-    </main>
     <hr>
-    <footer>
-        <h3>Подвал сайта</h3>
-        <p>параграф подвала с тестом</p>
-        <hr>
-        <ul>
-            <li>Мои контакты</li>
-            <li>8-800-555-35-35</li>
-            <li>web@gmail.com</li>
+
+    <section class="about-section">
+        <div class="company-description">
+            <h2>Development of <span>mobile applications</span> and <span>web services</span> of any complexity</h2>
+            <p>We create mobile applications for iOS, Android that transfer your business to mobile applications of your
+                customers' devices</p>
+        </div>
+
+        <div class="contact">
+            <form class="contact-form">
+                <h3>Leave your contacts and we will call you back within 30 minutes</h3>
+                <label for="phone">Phone number</label><br>
+                <input type="tel" id="phone" placeholder="+7 (111) 111-11-11" required><br>
+
+                <label for="name">Full name</label><br>
+                <input type="text" id="name" placeholder="Иван Иванов" required><br>
+
+                <br><button type="submit">Get consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="development-section">
+        <div class="companytech-stack">
+            <h2>Full development cycle</h2>
+            <p>We use proven technologies</p>
+            <div>
+                <h3>Web</h3>
+                <p>PHP / Javascript / Node.JS / Web Socket / Socket.io / Vue.js / Nuxt / MySQL / Laravel / GO lang /
+                    django / Python</p>
+            </div>
+            <div>
+                <h3>Mobile</h3>
+                <p>Swift / Kotlin / Alamofire / Firebase / CoreData / Room / Realm / Coroutine / RxJava / RxSwift / Unit
+                    Test / Navigation</p>
+            </div>
+        </div>
+
+        <div class="company-services">
+            <ul>
+                <li>iOS development</li>
+                <li>Android development</li>
+                <li>Web development</li>
+                <li>UI/UX design</li>
+                <li>Testing</li>
+                <li>Launch</li>
+                <li>IT consulting</li>
+            </ul>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="industries-section">
+        <h2>Developed more than <span>100</span> projects in <span>15</span> industries</h2>
+
+        <div class="industries-list">
+            <ul>
+                <li>Social media</li>
+                <li>Fitness and sport</li>
+                <li>Bank</li>
+                <li>Construction</li>
+                <li>Game projects</li>
+                <li>Education</li>
+                <li>Auto, transport</li>
+                <li>Medicine, health</li>
+                <li>Restaurants, food delivery</li>
+                <li>Marketplaces</li>
+                <li>AR technology</li>
+                <li>TV series</li>
+                <li>Startups</li>
+                <li>Religion</li>
+                <li>Online courses</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <h2>Projects we are proud of</h2>
+        <p>Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a
+            long-term partnership.</p>
+        <div class="projects-list">
+            <ul>
+                <li><button>I-teka</button></li>
+                <li><button>Dauletten</button></li>
+                <li><button>Guru Bosch</button></li>
+                <li><button>Santo</button></li>
+                <li><button>Home Credit Bank</button></li>
+                <li><button>BI Partners</button></li>
+                <li><button>Europharma</button></li>
+            </ul>
+            <button>View 100 more projects</button>
+        </div>
+
+        <div class="project-info">
+            <h2>I-teka</h2>
+            <p>The application is designed to search for drugs by availability in pharmacies in cities. During
+                quarantine, the application helped many people, which gives more value.</p>
+
+            <p>Business analysis / iOS / Android / QA / UI/UX Design</p>
+            <ul>
+                <li>Kazakhstan</li>
+                <li>Medicine</li>
+            </ul>
+
+            <ul>
+                <li><strong>+400%</strong><br>User Growth</li>
+                <li><strong>+200 000</strong><br>Active Users</li>
+            </ul>
+
+            <ul>
+                <li>App Store</li>
+                <li>Google Play</li>
+            </ul>
+            <img src="src/assets/img/i-teka.png" alt="i-teka" title="i-teka">
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="discuss-section">
+        <div class="dicsuss-text">
+            <h2>Let's discuss<br>Your project</h2>
+            <p>Let's figure out how to create an effective application,<br>
+                its cost and terms of its development</p>
+        </div>
+
+        <div class="discuss-contacts">
+            <form class="discuss-contacts-form">
+                <label for="phone">Best phone number</label><br>
+                <input type="tel" id="phone" placeholder="+7 (111) 111-11-11" required><br>
+
+                <label for="name">Full name</label><br>
+                <input type="text" id="name" placeholder="Иван Иванов" required><br>
+
+                <br><button type="submit">Discuss the project</button>
+            </form>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="dev-stages-section">
+        <h2 id="stages-title">Application Development Stages</h2>
+
+        <ol class="stages">
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/plan.png" alt="Analysis" title="Analysis">
+                    <h3>Analysis</h3>
+                    <p>We write technical specifications … and user needs.</p>
+                </article>
+            </li>
+
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/design.png" alt="Design" title="Design">
+                    <h3>Design</h3>
+                    <p>We adapt the corporate identity … draw clear interfaces.</p>
+                </article>
+            </li>
+
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/computer coding.png" alt="Development" title="Development">
+                    <h3>Development</h3>
+                    <p>We create an extensible architecture … integrate services.</p>
+                </article>
+            </li>
+
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/copyright.png" alt="Testing" title="Testing">
+                    <h3>Testing</h3>
+                    <p>We run functional testing and fix bugs …</p>
+                </article>
+            </li>
+
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/hosting.png" alt="Launching" title="Launching">
+                    <h3>Launching</h3>
+                    <p>We prepare store pages and publish to the App Store and Google Play.</p>
+                </article>
+            </li>
+
+            <li>
+                <article class="stage">
+                    <img src="src/assets/img/mobile setting.png" alt="Support" title="Support">
+                    <h3>Support</h3>
+                    <p>We monitor stability and update for new devices and OS versions.</p>
+                </article>
+            </li>
+        </ol>
+    </section>
+
+
+    <hr>
+
+    <section class="team-section">
+        <div class="team-info">
+            <h2>Our team</h2>
+            <p>Thousand is a full-cycle digital production company with its own product analysis,
+                design, web and mobile development.
+            </p>
+            <div>
+                <h2>28</h2>
+                <p>team members</p>
+            </div>
+            <div>
+                <h2>+100</h2>
+                <p>projects</p>
+            </div>
+            <div>
+                <h2>7 years</h2>
+                <p>in IT sphare</p>
+            </div>
+
+            <p>All the necessary specialists - form a designer to a tester - are on our staff.
+                We hire the best specialists in the market. It's expensive but worth it</p>
+        </div>
+        <img src="src/assets/img/team.png" alt="team" title="team">
+    </section>
+
+    <hr>
+
+    <section class="free-book-section">
+        <h2>Get the book for free by leaving<br>your contacts</h2>
+        <div class="book-contacts">
+            <form class="book-contacts-form">
+                <label for="phone">Phone number</label><br>
+                <input type="tel" id="phone" placeholder="+7 (111) 111-11-11" required><br>
+
+                <br><input type="text" placeholder="Your full name" required><br>
+
+                <br><label for="email">email</label><br>
+                <input type="email" id="email" placeholder="mail@mail.com" required><br>
+
+                <br><button type="submit">Send me ebook to my mail</button>
+            </form>
+        </div>
+        <img src="src/assets/img/book.png" alt="book" title="book">
+    </section>
+
+    <hr>
+
+    <section class="faq-section">
+        <h2 id="faq-title">FAQ</h2>
+
+        <ul class="faq-list">
+            <li>
+                <details>
+                    <summary>What is the cost of a mobile application?</summary>
+                    <div class="answer">
+                        Costs depend on scope, platforms, integrations, and timeline. We estimate after a short brief.
+                    </div>
+                </details>
+            </li>
+
+            <li>
+                <details open>
+                    <summary>How long will development take?</summary>
+                    <div class="answer">
+                        Medium projects: up to <b>3 months</b>. Large: <b>4–6 months</b>. Exact timing follows analysis.
+                    </div>
+                </details>
+            </li>
+
+            <li>
+                <details>
+                    <summary>Do you provide a guarantee?</summary>
+                    <div class="answer">Yes, a bug-fix warranty is included in all contracts.</div>
+                </details>
+            </li>
+
+            <li>
+                <details>
+                    <summary>Will you keep my idea confidential?</summary>
+                    <div class="answer">We can sign an NDA and follow internal security policies.</div>
+                </details>
+            </li>
         </ul>
-        <p>Все права защищены.</p>
+    </section>
+
+
+    <hr>
+
+    <footer class="site-footer">
+        <h2>IT WEBSITE</h2>
+        <ul>
+            <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+77783959026">+7 (778) 395-90-26</a>
+            </li>
+            <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:mail@mail.com">mail@mail.com</a>
+            </li>
+            <li>
+                <span class="contact-label">Address</span>
+                <span>City City, Street 90</span>
+            </li>
+            <li>
+                <button>Leave a request</button>
+            </li>
+        </ul>
+        <small>We work throughout the world</small>
     </footer>
 </body>
 
