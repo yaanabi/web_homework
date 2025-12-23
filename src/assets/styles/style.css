@@ -4,6 +4,7 @@
 
 
 /* хедер */
+
 .header-section {
     display: flex;
     font-size: 18px;
@@ -100,10 +101,85 @@
     padding-top: 150px;
     position: relative;
     height: 900px;
-    background-image: url('/src/assets/img/background-main.png');
-    background-size: 50%;
-    background-repeat: no-repeat;
-    background-position: right;
+}
+
+
+
+
+/* animated img */
+
+.animated-images {
+  position: absolute;
+  top: -100px;
+  left: 780px;
+  width: 700px;
+  height: 1200px;
+  z-index: -1;
+  transform: rotate(-12deg);
+  overflow: hidden;
+}
+
+.animated-image {
+  position: absolute;
+  width: 120%;
+  height: 150%;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.image-left {
+  background-image: url("/src/assets/img/column-left.webp");
+  animation: moveLeftColumn 15s infinite linear;
+  background-position: 10px center;
+}
+
+.image-left::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/src/assets/img/column-left.webp");
+  background-size: contain;
+  background-position: 10px center;
+  background-repeat: no-repeat;
+}
+
+.image-right {
+  background-image: url("/src/assets/img/column-right.webp");
+  animation: moveRightColumn 15s infinite linear;
+  background-position: 400px center;
+}
+
+.image-right::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/src/assets/img/column-right.webp");
+  background-size: contain;
+  background-position: 400px center;
+  background-repeat: no-repeat;
+}
+
+@keyframes moveLeftColumn {
+  0% {
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    transform: translateY(-100%) scale(1.05);
+  }
+}
+@keyframes moveRightColumn {
+  0% {
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    transform: translateY(100%) scale(1.05);
+  }
 }
 
 .company-description h2 {
@@ -416,9 +492,19 @@
         letter-spacing: -0.24px;
         color: #101828;
     }
-    .about-section {
-        background-size: contain;
+    
+    .animated-images {
+        top: -70px;
+        left: 390px;
+        height: 830px;
     }
+    .image-right {
+        background-position: 275px center;
+    }
+    .image-right::before {
+        background-position: 275px center;
+    }
+
     .development-section {
         gap: 70px;
     }
@@ -504,6 +590,18 @@
         width: 100%;
         text-align: center;
         padding-left: 0;
+    }
+
+    .animated-images {
+        top: -70px;
+        left: 390px;
+        height: 830px;
+    }
+    .image-right {
+        background-position: 275px center;
+    }
+    .image-right::before {
+        background-position: 275px center;
     }
 
     .about-section {
