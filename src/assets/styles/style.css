@@ -69,6 +69,12 @@
 .contacts svg+a {
     margin-left: -20px;
 }
+.contact-block {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
 
 .contacts a:hover {
     text-decoration: underline;
@@ -79,6 +85,11 @@
     gap: 16px;
     margin: 0;
 }
+
+.burger{
+    display: none;
+}
+
 
 /* первая страница*/
 
@@ -107,6 +118,10 @@
 }
 
 .company-description {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
     max-width: 650px;
 }
 
@@ -170,6 +185,90 @@
     text-align: left;
     padding-left: 24px;
 }
+
+/* development section */
+.development-section {
+    background-color: white;
+    display: flex;
+    gap: 200px;
+}
+
+.companytech-stack {
+    margin: 80px 108px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.head-text {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.head-text h2 {
+    font-weight: 700;
+    font-size: 36px;
+    margin: 0;
+}
+
+.head-text p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.info {
+    width: 496px;
+}
+
+.info h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.info p {
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.company-services {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 80px 0;
+    width: 233px;
+}
+
+.company-services ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.company-services li {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    white-space: nowrap;
+}
+
+.company-services li:hover {
+    font-weight: bold;
+    border-bottom: 2px solid #2D66EE;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.company-services li img {
+    width: auto;
+    height: 12px;
+}
+
 
 
 /* footer */
@@ -249,4 +348,214 @@
     padding: 0;
     cursor: pointer;
     text-align: left;
+}
+
+
+@media (max-width: 1439px) and (min-width: 768px) {
+    .header-section {
+        top: 16px;
+        left: 50%;
+        padding: 25px 32px;
+        border-radius: 12px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+        justify-content: space-between;
+        transform: translateX(-50%);
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .hide {
+        display: none;
+    }
+
+    .hide-phone { 
+        display: none;
+    }
+
+    .contacts {
+        margin-left: initial;
+    }
+
+    .logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .company-description {
+        position: absolute;
+        width: 383px;
+        height: 204px;
+        left: 32px;
+        top: 138px;
+        padding: 0;
+    }
+
+    .company-description h2 {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 28px;
+        line-height: 144%;
+        letter-spacing: 0.326451px;
+        color: #101828;
+    }
+
+    .company-description p {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-family: 'SF Pro Text', sans-serif;
+        font-weight: 500;
+        font-size: 15px;
+        line-height: 20px;
+        letter-spacing: -0.24px;
+        color: #101828;
+    }
+    .about-section {
+        background-size: contain;
+    }
+    .development-section {
+        gap: 70px;
+    }
+
+    .companytech-stack {
+        margin: 30px 40px;
+    }
+
+    .head-text {
+        width: 321px;
+    }
+
+    .head-text h2 {
+        font-size: 28px;
+    }
+
+    .info {
+        width: 300px;
+    }
+
+    .info p {
+        font-size: 14px;
+    }
+
+    .company-services {
+        font-size: 20px;
+        font-weight: 400;
+        margin: 145px 0 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .header-section {
+        /* width: min(425px, calc(100% - 32px));
+        height: 72px; */
+        top: 20px;
+        left: 50%;
+        padding: 24px 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+        justify-content: space-between;
+        transform: translateX(-50%);
+    }
+    .burger {
+        display: block;
+    }
+    .hide {
+        display: none;
+    }
+
+    .contacts {
+        display: none;
+    }
+
+    .logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .contact {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 24px auto 0;
+    }
+    .contact-form {
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: flex-start;
+    }
+    .contact-form > div {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .contact input {
+        width: 100%;
+    }
+
+    .contact button {
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .about-section {
+        background-size: contain;
+    }
+
+    .company-description {
+        position: static;
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .company-description h2 {
+        width: 383px;
+        height: 120px;
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 28px;
+        line-height: 144%;
+        letter-spacing: 0.326451px;
+        color: #101828;
+    }
+
+    .company-description p {
+        width: 383px;
+        height: 60px;
+        margin: 0;
+        font-family: 'SF Pro Text', sans-serif;
+        font-weight: 500;
+        font-size: 15px;
+        line-height: 20px;
+        letter-spacing: -0.24px;
+        color: #101828;
+    }
+    .development-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .companytech-stack {
+        margin: 30px 17px 0;
+    }
+
+    .info {
+        width: 320px;
+    }
+
+    .company-services {
+        margin: 0 17px 40px;
+    }
 }
